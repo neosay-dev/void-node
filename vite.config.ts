@@ -1,3 +1,4 @@
 import { defineConfig } from 'vite';
 
-export default defineConfig({ base: '/void-node/' });
+// Relative asset URLs work at both the Pages project URL and a custom domain.
+export default defineConfig({ base: './' });
