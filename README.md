@@ -28,4 +28,4 @@ npm run preview
 
 The top panel provides import, export, theme, and viewport controls. Import replaces the board and can be undone. Invalid files leave the board intact. The save status reports storage failures; export a backup if saving fails. Clearing browser data removes local boards and images.
 
-The site is published at http://void-node.c6t.ru/. The GitHub Actions workflow in `.github/workflows/pages.yml` tests, builds, and deploys pushes to `main`. GitHub Pages uses GitHub Actions as its publishing source. Vite uses relative asset URLs so the build works on both a custom domain and the GitHub Pages project path.
+The site is published at https://void-node.c6t.ru/. The GitHub Actions workflow in `.github/workflows/pages.yml` tests, builds, and deploys pushes to `main`. Keep GitHub Actions as the Pages publishing source and `void-node.c6t.ru` as the custom domain. The workflow reads the base path from Pages before building; local builds use relative asset paths.
